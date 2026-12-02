@@ -359,10 +359,7 @@ function renderCurrentExercise() {
     const ytUrl = 'https://youtube.com' + encodeURIComponent(ex.query || 'English conversation practice');
     html = `<span class="pill" style="color:#ef4444;">🎥 INMERSIÓN EN VIDEO REAL</span><div style="background:#0f172a;padding:18px;border-radius:12px;margin:12px 0;border:1px solid #334155;"><h3 style="margin:0 0 8px;">${ex.title}</h3><p style="color:#94a3b8;font-size:0.92rem;line-height:1.5;margin-bottom:16px;">${ex.tip}</p><a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="display:inline-block;text-decoration:none;background:#ef4444;">▶ Ver ejemplos en YouTube ↗</a></div><button type="button" class="btn" style="width:100%;" onclick="nextExerciseStep()">Finalizar Unidad →</button>`;
       <button type="button" class="btn" style="width:100%;" onclick="nextExerciseStep()">Ya vi el video · Responder Preguntas →</button>`;
-  else if (ex.type === 'video_search_fallback') {
-    const ytUrl = 'https://youtube.com' + encodeURIComponent(ex.query || 'English conversation practice');
-    html = `<span class="pill" style="color:#ef4444;">🎥 INMERSIÓN EN VIDEO REAL</span><div style="background:#0f172a;padding:18px;border-radius:12px;margin:12px 0;border:1px solid #334155;"><h3 style="margin:0 0 8px;">${ex.title}</h3><p style="color:#94a3b8;font-size:0.92rem;line-height:1.5;margin-bottom:16px;">${ex.tip}</p><a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="display:inline-block;text-decoration:none;background:#ef4444;">▶ Ver ejemplos en YouTube ↗</a></div><button type="button" class="btn" style="width:100%;" onclick="nextExerciseStep()">Finalizar Unidad →</button>`;
-   } else if (ex.type === 'chunk') {
+  } else if (ex.type === 'chunk') {
     const isErrCorr = String(ex.chunk || '').includes('Error Correction') || String(ex.example || '').startsWith('Correcto:');
     if (isErrCorr) ex.explanation = ex.example;
     html = isErrCorr
