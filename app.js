@@ -1,5 +1,6 @@
 var FIREBASE_DB_URL = 'https://' + 'ingles-familia-default-rtdb' + '.firebaseio.' + 'com/family_english.json';
 const STORAGE_KEY = 'family_english_pro_v3';
+function getTodayStr() { return new Date().toISOString().split('T')[0]; }
 const LEVELS = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const DAILY_GOAL_EXERCISES = 25;
 const DAILY_GOAL_XP = 150;
