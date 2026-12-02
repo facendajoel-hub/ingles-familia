@@ -34,8 +34,18 @@ const UNIT_TITLES = [
   'Discurso Filosófico y Abstracto', 'Interpretación Simultánea y Paráfrasis', 'Oratoria Improvisada sin Fricción', 'Crítica de Arte, Cine y Literatura',
   'Dialectos, Modismos y Variantes Globales', 'Redacción Editorial y Ensayística', 'Debate Socrático en Tiempo Real', 'Maestría Total C2: Certificación Familiar'
 ];
-const UNIT_MEDIA_BANK = { 1: { videoId: 'pKaq0HO5lDI', videoTitle: '5-Minute English Conversation Practice: Greetings & Introductions', tip: 'Observa el video prestando atención a cómo Kevin y Lily se presentan y preguntan de dónde son.' } };
-function getTodayStr() { return new Date().toISOString().split('T')[0]; }
+const UNIT_MEDIA_BANK = {
+  1: {
+    videoId: 'pKaq0HO5lDI',
+    videoTitle: '5-Minute English Conversation Practice: Greetings & Introductions',
+    tip: 'Observa el video de Kevin y Lily prestando atención a dónde se conocen, a qué se dedican y de qué ciudad vienen.',
+    questions: [
+      { question: '🎥 Pregunta 1 del Video: Where do Kevin and Lily meet?', options: ['In line at a coffee shop', 'At a train station', 'In a library'], answer: 0 },
+      { question: '🎥 Pregunta 2 del Video: What is Lily’s job?', options: ['She is a doctor', 'She is a teacher at a primary school', 'She is a chef'], answer: 1 },
+      { question: '🎥 Pregunta 3 del Video: Where is Kevin from?', options: ['Los Angeles', 'Toronto', 'New York'], answer: 2 }
+    ]
+  }
+};
 function norm(s) { return String(s || '').toLowerCase().replace(/[.,!?;:'"¿¡]/g, '').replace(/\s+/g, ' ').trim(); }
 function escapeQuote(str) { return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;'); }
 function getAvatarSvg(id) { return (AVATAR_OPTIONS.find(a => a.id === id) || AVATAR_OPTIONS[0]).svg; }
