@@ -328,8 +328,13 @@ const ytEmbed = 'https://youtube.com' + ex.videoId;
   else if (ex.type === 'video_search_fallback') {
     const ytUrl = 'https://youtube.com' + encodeURIComponent(ex.query || 'English conversation practice');
     html = `<span class="pill" style="color:#ef4444;">🎥 INMERSIÓN EN VIDEO REAL</span><div style="background:#0f172a;padding:18px;border-radius:12px;margin:12px 0;border:1px solid #334155;"><h3 style="margin:0 0 8px;">${ex.title}</h3><p style="color:#94a3b8;font-size:0.92rem;line-height:1.5;margin-bottom:16px;">${ex.tip}</p><a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn" style="display:inline-block;text-decoration:none;background:#ef4444;">▶ Ver ejemplos en YouTube ↗</a></div><button type="button" class="btn" style="width:100%;" onclick="nextExerciseStep()">Finalizar Unidad →</button>`;
-  } else if (ex.type === 'chunk') {
-    html = `<span class="pill">CHUNK EN CONTEXTO</span><h3>"${ex.chunk}"</h3><p style="color:var(--muted);font-style:italic;">"${ex.example}"</p><div style="margin-bottom:12px;"><button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.95)">🔊 Normal</button> <button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.45)">🐢 Lento</button></div>${ex.options.map((o, i) => `<button class="option-btn" onclick="submitChoice(${i},${ex.answer})">${o}</button>`).join('')}`;
+   } else if (ex.type === 'chunk') {
+    const isErrCorr = String(ex.chunk || '').includes('Error Correction') || String(ex.example || '').startsWith('Correcto:');
+    if (isErrCorr) ex.explanation = ex.example;
+    html = isErrCorr
+      ? `<span class="pill" style="color:#fbbf24;">🔍 CORRECCIÓN DE ERRORES</span><h3>${ex.chunk.replace(/^Error Correction:\s*/i, '')}</h3>${ex.options.map((o, i) => `<button class="option-btn" onclick="submitChoice(${i},${ex.answer})">${o}</button>`).join('')}`
+      : `<span class="pill">CHUNK EN CONTEXTO</span><h3>"${ex.chunk}"</h3><p style="color:var(--muted);font-style:italic;">"${ex.example}"</p><div style="margin-bottom:12px;"><button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.95)">🔊 Normal</button> <button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.45)">🐢 Lento</button></div>${ex.options.map((o, i) => `<button class="option-btn" onclick="submitChoice(${i},${ex.answer})">${o}</button>`).join('')}`;
+  }
   } else if (ex.type === 'builder') {
     const shuf = [...ex.target.split(' ')].sort(() => Math.random() - 0.5);
     html = `<span class="pill">CONSTRUCTOR DE ORACIONES</span><p>${ex.prompt}</p><div id="b-zone" style="min-height:48px;background:#0f172a;border:2px dashed #475569;border-radius:10px;padding:8px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;"></div><div style="margin-bottom:14px;">${shuf.map((w, i) => `<span id="bw-${i}" class="word-chip" onclick="toggleBWord(${i},'${escapeQuote(w)}')">${w}</span>`).join('')}</div><button class="btn" style="width:100%;" onclick="checkBuilder()">Comprobar</button>`;
@@ -347,7 +352,8 @@ const ytEmbed = 'https://youtube.com' + ex.videoId;
     html = `<span class="pill">${ex.stepLabel || 'SPEAKING'}</span><h3>"${ex.target}"</h3>${ex.translation ? `<p style="color:var(--muted);font-size:0.9rem;">🇪🇸 ${ex.translation}</p>` : ''}<div style="margin-bottom:12px;"><button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.target)}',0.95)">🔊 Normal</button> <button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.target)}',0.45)">🐢 Lento</button></div><button class="btn" style="width:100%;" onclick="startSpeech('${escapeQuote(ex.target)}')">🎙️ Hablar</button><div id="sp-txt" style="margin-top:8px;color:var(--muted);text-align:center;"></div>`;
   }
   m.innerHTML = `<div class="card" style="max-width:660px;width:100%;"><div style="display:flex;justify-content:space-between;margin-bottom:10px;"><strong>${currentSession.title}</strong><button class="btn btn-outline" style="padding:4px 10px;" onclick="closeLessonModal()">✕</button></div><div style="background:#0f172a;height:8px;border-radius:99px;margin-bottom:8px;"><div style="background:var(--accent);height:100%;width:${pct}%;border-radius:99px;"></div></div><small style="color:var(--muted);display:block;text-align:right;margin-bottom:12px;">Paso ${idx + 1} de ${total}</small>${html}<div id="ex-fb" style="margin-top:14px;"></div></div>`;
-  const autoText = ex.type === 'chunk' ? (ex.example || ex.chunk) : ex.type === 'speaking' ? ex.target : ex.type === 'dictation' ? ex.en : ex.type === 'listening' ? ex.audio : null;
+   const isErrCorr = ex.type === 'chunk' && (String(ex.chunk || '').includes('Error Correction') || String(ex.example || '').startsWith('Correcto:'));
+  const autoText = (ex.type === 'chunk' && !isErrCorr) ? (ex.example || ex.chunk) : ex.type === 'speaking' ? ex.target : ex.type === 'dictation' ? ex.en : ex.type === 'listening' ? ex.audio : null;
   if (autoText) speakText(autoText, 0.95);
 }
 function renderBuilderAnswerZone() {
