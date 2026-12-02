@@ -334,7 +334,6 @@ const ytEmbed = 'https://youtube.com' + ex.videoId;
     html = isErrCorr
       ? `<span class="pill" style="color:#fbbf24;">🔍 CORRECCIÓN DE ERRORES</span><h3>${ex.chunk.replace(/^Error Correction:\s*/i, '')}</h3>${ex.options.map((o, i) => `<button class="option-btn" onclick="submitChoice(${i},${ex.answer})">${o}</button>`).join('')}`
       : `<span class="pill">CHUNK EN CONTEXTO</span><h3>"${ex.chunk}"</h3><p style="color:var(--muted);font-style:italic;">"${ex.example}"</p><div style="margin-bottom:12px;"><button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.95)">🔊 Normal</button> <button class="btn btn-outline" onclick="speakText('${escapeQuote(ex.example)}',0.45)">🐢 Lento</button></div>${ex.options.map((o, i) => `<button class="option-btn" onclick="submitChoice(${i},${ex.answer})">${o}</button>`).join('')}`;
-  }
   } else if (ex.type === 'builder') {
     const shuf = [...ex.target.split(' ')].sort(() => Math.random() - 0.5);
     html = `<span class="pill">CONSTRUCTOR DE ORACIONES</span><p>${ex.prompt}</p><div id="b-zone" style="min-height:48px;background:#0f172a;border:2px dashed #475569;border-radius:10px;padding:8px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;"></div><div style="margin-bottom:14px;">${shuf.map((w, i) => `<span id="bw-${i}" class="word-chip" onclick="toggleBWord(${i},'${escapeQuote(w)}')">${w}</span>`).join('')}</div><button class="btn" style="width:100%;" onclick="checkBuilder()">Comprobar</button>`;
