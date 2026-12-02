@@ -354,7 +354,7 @@ function renderCurrentExercise() {
    const isErrCorr = ex.type === 'chunk' && (String(ex.chunk || '').includes('Error Correction') || String(ex.example || '').startsWith('Correcto:'));
   else if (ex.type === 'video_lesson') {
     const ytDirect = 'https://youtube.com' + ex.videoId;
-    const ytEmbed = 'https://youtube.com' + ex.videoId + '?fs=1&rel=0';
+const ytEmbed = 'https://youtube.com' + ex.videoId + '?fs=1&rel=0';
     html = '<span class="pill" style="color:#ef4444;">🎥 CONVERSACIÓN REAL DE CIERRE</span>' +
       '<h3 style="margin:10px 0;">' + ex.videoTitle + '</h3>' +
       (ex.tip ? '<p style="color:#94a3b8;font-size:0.9rem;margin-bottom:12px;">' + ex.tip + '</p>' : '') +
