@@ -308,6 +308,11 @@ function startUnitLesson(unitNumber) {
   currentSession = { mode: 'unit', unitNumber, title: `Unidad ${unitNumber}: ${UNIT_TITLES[unitNumber - 1] || ''}`, exercises, index: startIdx, correctCount: startCorrect, builderSelected: [] };
   openLessonModal(); renderCurrentExercise();
 }
+  const gTip = getUnitData(ex.unitNumber || currentSession.unitNumber)?.grammarTip;
+  const grammarBtnHtml = (gTip && ex.type !== 'grammar_tip')
+    ? `<div style="margin-bottom:10px;text-align:right;"><button type="button" class="btn btn-outline" style="padding:4px 10px;font-size:0.8rem;color:#fbbf24;border-color:#fbbf24;" onclick="const g=document.getElementById('gram-help-box');g.style.display=g.style.display==='none'?'block':'none';">📘 Explicación Gramatical</button></div>
+       <div id="gram-help-box" style="display:none;background:#1e293b;border:1px solid #fbbf24;border-radius:10px;padding:12px;margin-bottom:12px;font-size:0.88rem;line-height:1.5;"><strong style="color:#fbbf24;">${gTip.title}</strong><ul style="margin:6px 0 0;padding-left:20px;">${gTip.rules.map(r => `<li>${r}</li>`).join('')}</ul></div>`
+    : '';
 function startSrsReview() {
   const user = appState.users[appState.activeUserId];
   if (!user?.srsQueue?.length) { alert('¡No tienes repasos pendientes en SRS!'); return; }
@@ -430,7 +435,7 @@ function checkDictation() {
   const targetWords = cleanDictation(ex.en).split(' ').filter(Boolean);
   const matched = targetWords.filter(w => userWords.includes(w)).length;
   const accuracy = Math.round((matched / Math.max(1, targetWords.length)) * 100);
-  const ok = accuracy >= 80;
+    const ok = accuracy >= 70;
   const diffHtml = ex.en.split(' ').map(orig => `<span style="color:${userWords.includes(cleanDictation(orig)) ? '#34d399' : '#f87171'};font-weight:600;">${orig}</span>`).join(' ');
   showFb(ok, `<div style="margin-bottom:4px;">Precisión auditiva: <strong>${accuracy}%</strong> ${ok && accuracy < 100 ? '(¡Aprobado por comprensión!)' : ''}</div><div>🇬🇧 <strong>Revisión:</strong> ${diffHtml}</div><div style="margin-top:4px;color:#fde68a;">🇪🇸 <strong>Traducción:</strong> "${ex.es}"</div>`);
 }
