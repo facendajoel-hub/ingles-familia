@@ -322,7 +322,7 @@ function renderCurrentExercise() {
     html = `<span class="pill">COMPRENSIÓN DE LECTURA</span><p style="font-weight:600;margin:12px 0;">${ex.question}</p>${ex.options.map((opt, i) => `<button class="option-btn" onclick="submitChoice(${i}, ${ex.answer})">${opt}</button>`).join('')}`;
   } else if (ex.type === 'video_lesson') {
     const ytDirect = 'https://youtube.com' + ex.videoId;
-    const ytEmbed = 'https://youtube.com' + ex.videoId;
+const ytEmbed = 'https://youtube.com' + ex.videoId;
     html = `<span class="pill" style="color:#ef4444;">🎥 CONVERSACIÓN REAL DE CIERRE</span><h3 style="margin:10px 0;">${ex.videoTitle}</h3>${ex.tip ? `<p style="color:#94a3b8;font-size:0.9rem;margin-bottom:12px;">${ex.tip}</p>` : ''}<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin-bottom:12px;background:#000;border:1px solid #334155;"><iframe src="${ytEmbed}" title="${escapeQuote(ex.videoTitle)}" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;"><a href="${ytDirect}" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="text-decoration:none;">▶️ Abrir directamente en YouTube</a></div><button type="button" class="btn" style="width:100%;" onclick="nextExerciseStep()">Ya vi el video · Finalizar Unidad →</button>`;
   }
   else if (ex.type === 'video_search_fallback') {
