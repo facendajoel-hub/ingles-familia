@@ -47,16 +47,19 @@ window.UNIT_CONTENT_BANK['1'] = {
     { en: 'Nice to meet you, Alex! Welcome to our neighborhood.', es: '¡Mucho gusto en conocerte, Alex! Bienvenido a nuestro vecindario.' },
     { en: 'How is it going today? I am doing great, thank you so much!', es: '¿Cómo te va hoy? Me va genial, ¡muchas gracias!' }
   ],
-  video: {
-    title: 'Conversación Real: Saludos y Presentaciones en Inglés (Pre-A1)',
-    query: 'English conversation greetings and introductions for beginners slow clear',
-    tip: 'Observa el video durante 2 o 3 minutos prestando atención a cómo los hablantes nativos entonan "Nice to meet you" y "Where are you from?" sin traducir palabra por palabra.'
-  },
   pronunciation: [
     { en: 'Nice to meet you!', es: '¡Mucho gusto en conocerte!' },
     { en: 'Where are you from?', es: '¿De dónde eres?' },
     { en: 'How is it going today?', es: '¿Cómo te va hoy?' },
     { en: 'Good morning! My name is Alex and I am from Canada.', es: '¡Buenos días! Mi nombre es Alex y soy de Canadá.' },
     { en: 'I am doing great, thank you so much! Welcome to the neighborhood.', es: 'Me va genial, ¡muchas gracias! Bienvenido al vecindario.' }
-  ]
+  ],
+  video: {
+    title: 'Conversación Real: Saludos y Presentaciones en Inglés (Pre-A1)',
+    videoId: 'pKaq0HO5lDI',
+    embedUrl: 'https://www.youtube.com/embed/pKaq0HO5lDI',
+    url: 'https://www.youtube.com/watch?v=pKaq0HO5lDI',
+    query: 'English conversation greetings and introductions for beginners slow clear',
+    tip: 'Observa el video durante 2 o 3 minutos prestando atención a cómo los hablantes nativos entonan "Nice to meet you" y "Where are you from?" sin traducir palabra por palabra.'
+  }
 };
