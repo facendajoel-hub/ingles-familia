@@ -102,31 +102,34 @@ function checkDailyReset(user) {
   }
 }
 if ('speechSynthesis' in window) { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices(); }
-function speakText(text, rate = 0.95) {
+function getNaturalEnglishVoices() {
+  const all = window.speechSynthesis.getVoices().filter(v => v.lang.startsWith('en'));
+  const natural = all.filter(v => /Natural|Online|Neural|Google|Microsoft Aria|Microsoft Jenny|Microsoft Guy|Samantha/i.test(v.name));
+  return natural.length ? natural : all;
+}
+function speakText(text, rate = 0.92) {
   if (!('speechSynthesis' in window) || !text) return;
   try {
     window.speechSynthesis.cancel(); window.speechSynthesis.resume();
     const utter = new SpeechSynthesisUtterance(String(text));
-    const voices = window.speechSynthesis.getVoices();
-    const enVoice = voices.find(v => v.lang.includes('en-US')) || voices.find(v => v.lang.startsWith('en'));
+    const pool = getNaturalEnglishVoices();
+    const enVoice = pool.find(v => v.lang.includes('en-US')) || pool[0];
     if (enVoice) utter.voice = enVoice;
-    utter.lang = 'en-US'; utter.rate = rate; utter.volume = 1.0;
+    utter.lang = 'en-US'; utter.rate = rate; utter.pitch = 1.02; utter.volume = 1.0;
     window.speechSynthesis.speak(utter);
   } catch (e) {}
 }
-function playDialogueSequence(lines, rate = 0.95) {
+function playDialogueSequence(lines, rate = 0.92) {
   if (!('speechSynthesis' in window) || !lines || !lines.length) return;
   window.speechSynthesis.cancel(); window.speechSynthesis.resume();
-  const voices = window.speechSynthesis.getVoices().filter(v => v.lang.startsWith('en'));
-  const fem = voices.filter(v => /Natural|Neural|Google|Aria|Jenny|Zira|Samantha|Victoria|Karen|Moira/i.test(v.name) && !/David|Mark|Guy|Daniel|Alex/i.test(v.name));
-  const pool = fem.length ? fem : voices;
+  const pool = getNaturalEnglishVoices();
   const voiceA = pool[0] || null, voiceB = pool[1] || voiceA;
   const speakers = [...new Set(lines.map(l => l.speaker))];
   lines.forEach((line, idx) => {
     const u = new SpeechSynthesisUtterance(line.en);
     const isSecond = speakers.indexOf(line.speaker) === 1;
     if (voiceA) u.voice = isSecond ? voiceB : voiceA;
-    u.lang = 'en-US'; u.rate = rate; u.pitch = isSecond ? 1.0 : 1.15;
+    u.lang = 'en-US'; u.rate = rate; u.pitch = isSecond ? 0.98 : 1.08;
     setTimeout(() => window.speechSynthesis.speak(u), idx === 0 ? 60 : 0);
   });
 }
