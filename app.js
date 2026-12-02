@@ -302,11 +302,6 @@ function buildSessionExercises(unitNumber) {
   }
   return steps;
 }
-function startUnitLesson(unitNumber) {
-  const u = appState.users[appState.activeUserId], exercises = buildSessionExercises(unitNumber);
-  let startIdx = 0, startCorrect = 0;
-  if (u && u.savedSession && u.savedSession.unitNumber === unitNumber && u.savedSession.index > 0 && u.savedSession.index < exercises.length) { startIdx = u.savedSession.index; startCorrect = u.savedSession.correctCount || 0; }
-  currentSession = { mode: 'unit', unitNumber, title: `Unidad ${unitNumber}: ${UNIT_TITLES[unitNumber - 1] || ''}`, exercises, index: startIdx, correctCount: startCorrect, builderSelected: [] };
  function startUnitLesson(unitNumber) {
   const u = appState.users[appState.activeUserId], exercises = buildSessionExercises(unitNumber);
   let startIdx = 0, startCorrect = 0;
