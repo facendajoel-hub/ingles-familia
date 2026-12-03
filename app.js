@@ -7,7 +7,6 @@ var FIREBASE_DB_URL =
 ];
 const DAILY_GOAL_EXERCISES = 25;
 const DAILY_GOAL_XP = 150;
-
 const AVATAR_OPTIONS = [
   {
     id: 'diojan',
