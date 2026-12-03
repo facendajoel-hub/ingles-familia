@@ -1,8 +1,8 @@
 var FIREBASE_DB_URL =
-  'https://ingles-familia-default-rtdb.' +
-  '://firebaseio.com';
-const STORAGE_KEY = 'family_english_pro_v3';
-const LEVELS = [
+  'https://' +
+  'ingles-familia-default-rtdb' +
+  '.firebaseio.' +
+  'com/family_english.json';
   'Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'
 ];
 const DAILY_GOAL_EXERCISES = 25;
