@@ -3,12 +3,12 @@ var FIREBASE_DB_URL =
   'ingles-familia-default-rtdb' +
   '.firebaseio.' +
   'com/family_english.json';
-  'Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'
-];
+const STORAGE_KEY = 'family_english_pro_v3';
+const LEVELS = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const DAILY_GOAL_EXERCISES = 25;
 const DAILY_GOAL_XP = 150;
+
 const AVATAR_OPTIONS = [
-  {
     id: 'diojan',
     label: 'Ejecutivo',
     svg: '<svg viewBox="0 0 100 100">' +
