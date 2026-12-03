@@ -855,8 +855,13 @@ function getUnitData(unitNumber) {
 function buildSessionExercises(unitNumber) {
   const data = getUnitData(unitNumber);
   const title = UNIT_TITLES[unitNumber - 1] || `Unit ${unitNumber}`;
-  const media = UNIT_MEDIA_BANK[unitNumber] ||
-    (data.video && data.video.videoId ? { videoId: data.video.videoId, videoTitle: data.video.title, tip: data.video.tip } : null);
+    const media = UNIT_MEDIA_BANK[unitNumber] ||
+    (data.video && data.video.videoId ? {
+      videoId: data.video.videoId,
+      videoTitle: data.video.title,
+      tip: data.video.tip,
+      questions: data.video.questions || []
+    } : null);
   const steps = [];
 
   if (data.grammarTip) steps.push({ type: 'grammar_tip', unitNumber, ...data.grammarTip });
