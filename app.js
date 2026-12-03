@@ -1141,10 +1141,13 @@ function renderCurrentExercise() {
       <div id="sp-txt" style="margin-top:8px;
         text-align:center;"></div>`;
   } else if (ex.type === 'video_lesson') {
-    const ytDirect = 'https://youtube.com' +
-      ex.videoId;
-    const ytEmbed = 'https://youtube.com' +
-      ex.videoId + '?fs=1&rel=0';
+        const ytDirect =
+      'https://www.' + 'youtube.' +
+      'com/watch?v=' + ex.videoId;
+    const ytEmbed =
+      'https://www.' + 'youtube.' +
+      'com/embed/' + ex.videoId +
+      '?fs=1&rel=0';
     const tip = ex.tip
       ? `<p style="color:#94a3b8;font-size:0.9rem;
           margin-bottom:12px;">${ex.tip}</p>` : '';
@@ -1179,9 +1182,10 @@ function renderCurrentExercise() {
       <button type="button" class="btn" style="width:100%;"
         onclick="nextExerciseStep()">Ya vi el video →</button>`;
   } else if (ex.type === 'video_search_fallback') {
-    const ytUrl = 'https://youtube.com?' +
-      'search_query=' +
-      encodeURIComponent(ex.query || 'English conversation');
+        const ytUrl =
+      'https://www.' + 'youtube.' +
+      'com/results?search_query=' +
+      encodeURIComponent(ex.query || 'English');
     html = `<span class="pill" style="color:#ef4444;">
         🎥 VIDEO</span>
       <div style="background:#0f172a;padding:18px;
