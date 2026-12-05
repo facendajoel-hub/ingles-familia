@@ -1,4 +1,4 @@
-const CACHE_NAME = 'family-english-offline-v7';
+const CACHE_NAME = 'family-english-offline-v8';
 const ASSETS = [
   './',
   './index.html',
