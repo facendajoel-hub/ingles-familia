@@ -81,7 +81,7 @@ window.UNIT_CONTENT_BANK['1'] = {
 // ============================================================================
 // FAMILY ENGLISH PRO - CURRICULUM.JS (UNIDAD 2: 50 EJERCICIOS COMPLETOS)
 // ============================================================================
-window.UNIT_CONTENT_BANK['2'] = {x  
+window.UNIT_CONTENT_BANK['2'] = {  
   reading: {
     title: 'Exchanging Phone Numbers & Ages (Números, Edad y Teléfonos)',
     lines: [
