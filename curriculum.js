@@ -78,3 +78,91 @@ window.UNIT_CONTENT_BANK['1'] = {
     { en: 'How long have you lived in this building?', es: '¿Cuánto tiempo llevas viviendo en este edificio?' }
   ]
 };
+// ============================================================================
+// FAMILY ENGLISH PRO - CURRICULUM.JS (UNIDAD 2: 50 EJERCICIOS COMPLETOS)
+// ============================================================================
+window.UNIT_CONTENT_BANK['2'] = {
+  reading: {
+    title: 'Exchanging Phone Numbers & Ages (Números, Edad y Teléfonos)',
+    lines: [
+      { speaker: 'Liam', en: 'Good afternoon, Sofia! Are you registering for the new English class at the community center today?', es: '¡Buenas tardes, Sofia! ¿Te estás inscribiendo hoy en la nueva clase de inglés del centro comunitario?' },
+      { speaker: 'Sofia', en: 'Yes, I am! The receptionist is asking for my personal information on this form. By the way, how old are you, Liam?', es: '¡Sí! La recepcionista me está pidiendo mi información personal en este formulario. Por cierto, ¿cuántos años tienes, Liam?' },
+      { speaker: 'Liam', en: 'I am twenty-eight years old. What about you? And how old is your younger brother, Carlos?', es: 'Tengo veintiocho años. ¿Y tú? ¿Y cuántos años tiene tu hermano menor, Carlos?' },
+      { speaker: 'Sofia', en: 'I am thirty years old, and Carlos is thirteen. People often confuse thirteen and thirty when I say them fast!', es: 'Tengo treinta años y Carlos tiene trece. ¡La gente suele confundir trece y treinta cuando los digo rápido!' },
+      { speaker: 'Liam', en: 'That happens all the time! Hey, what is your phone number so we can share study notes?', es: '¡Eso pasa todo el tiempo! Oye, ¿cuál es tu número de teléfono para que podamos compartir apuntes de estudio?' },
+      { speaker: 'Sofia', en: 'Sure! My phone number is eight-oh-nine, double five, four-three-two-one. Please send me a message later!', es: '¡Claro! Mi número de teléfono es ocho-cero-nueve, doble cinco, cuatro-tres-dos-uno. ¡Por favor envíame un mensaje más tarde!' }
+    ],
+    questions: [
+      { question: 'Where are Liam and Sofia registering for the new English class?', options: ['At the community center', 'At the airport', 'At a supermarket'], answer: 0 },
+      { question: 'How old is Liam?', options: ['Twenty-eight years old', 'Thirty years old', 'Thirteen years old'], answer: 0 },
+      { question: 'How old is Sofia?', options: ['Thirteen years old', 'Twenty-eight years old', 'Thirty years old'], answer: 2 },
+      { question: 'How old is Sofia\'s younger brother, Carlos?', options: ['Thirty', 'Thirteen', 'Three'], answer: 1 },
+      { question: 'Which numbers do people often confuse when Sofia says them fast?', options: ['Thirteen and thirty', 'Eight and nine', 'Four and five'], answer: 0 },
+      { question: 'How does Sofia pronounce the digit 0 in her phone number?', options: ['Like the letter "oh"', 'Like the word "nothing"', 'She skips it'], answer: 0 },
+      { question: 'What is Sofia\'s phone number?', options: ['809-554-321', '829-443-210', '809-543-211'], answer: 0 },
+      { question: 'Why does Liam ask for Sofia\'s phone number?', options: ['To share study notes', 'To order food', 'To call a taxi'], answer: 0 }
+    ]
+  },
+  chunks: [
+    { chunk: 'How old are you?', meaning: '¿Cuántos años tienes?', example: 'By the way, how old are you, Liam?', options: ['¿Cuántos años tienes?', '¿Dónde vives?', '¿Qué hora es?'], answer: 0 },
+    { chunk: 'I am twenty-eight years old.', meaning: 'Tengo veintiocho años.', example: 'I am twenty-eight years old and I live in the city.', options: ['Tengo ochenta y dos años.', 'Tengo veintiocho años.', 'Él tiene veintiocho años.'], answer: 1 },
+    { chunk: 'What is your phone number?', meaning: '¿Cuál es tu número de teléfono?', example: 'Hey, what is your phone number so we can share study notes?', options: ['¿Tienes un teléfono nuevo?', '¿Dónde está tu teléfono?', '¿Cuál es tu número de teléfono?'], answer: 2 },
+    { chunk: 'Eight-oh-nine, double five...', meaning: 'Ocho-cero-nueve, doble cinco... (0 = "oh", dígitos repetidos = "double")', example: 'My phone number is eight-oh-nine, double five, four-three-two-one.', options: ['Ocho-cero-nueve, doble cinco...', 'Ochenta y nueve, cincuenta y cinco...', 'Ocho-diez-nueve, cinco...'], answer: 0 },
+    { chunk: 'That happens all the time!', meaning: '¡Eso pasa todo el tiempo!', example: 'People confuse thirteen and thirty. — That happens all the time!', options: ['¡Eso nunca pasa!', '¡Eso pasa todo el tiempo!', '¡Qué buena idea!'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo se dice la edad en inglés?"', meaning: 'En inglés nunca usamos "have" para la edad; siempre usamos el verbo TO BE (am/is/are).', example: 'Correcto: I am thirty years old.', options: ['I have thirty years.', 'I am thirty years old.', 'I has thirty years old.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo diferenciar 13 y 30 al pronunciar?"', meaning: 'En los números -teen (13-19) el acento va al final (thirTEEN); en -ty (20-90) va al inicio (THIRty).', example: 'Correcto: Carlos is thirTEEN, and Sofia is THIRty.', options: ['Thirteen y thirty suenan exactamente igual.', 'En thirTEEN el acento va al final y en THIRty al principio.', 'Se escriben igual pero significan distinto.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo preguntar la edad de una mujer?"', meaning: 'Para ella (she) siempre usamos "is" después de "How old".', example: 'Correcto: How old is your sister Elena?', options: ['How old are your sister Elena?', 'How old is your sister Elena?', 'How many years have Elena?'], answer: 1 },
+    { chunk: 'Please send me a message later!', meaning: '¡Por favor envíame un mensaje más tarde!', example: 'Here is my number. Please send me a message later!', options: ['¡Por favor llámame ayer!', '¡Por favor envíame un mensaje más tarde!', '¡No me escribas hoy!'], answer: 1 }
+  ],
+  builders: [
+    { prompt: 'Active Recall · Di tu edad correctamente en inglés (28 años):', target: 'I am twenty eight years old', translation: 'Tengo veintiocho años' },
+    { prompt: 'Active Recall · Pregunta la edad a otra persona:', target: 'How old are you today', translation: '¿Cuántos años tienes hoy?' },
+    { prompt: 'Active Recall · Pregunta el número de teléfono:', target: 'What is your phone number please', translation: '¿Cuál es tu número de teléfono, por favor?' },
+    { prompt: 'Active Recall · Comparte el inicio de un número dígito por dígito:', target: 'My phone number is eight oh nine', translation: 'Mi número de teléfono es ocho-cero-nueve' },
+    { prompt: 'Active Recall · Di que tu hermano tiene trece años:', target: 'My brother is thirteen years old', translation: 'Mi hermano tiene trece años' },
+    { prompt: 'Active Recall · Di que ella tiene treinta años:', target: 'She is thirty years old now', translation: 'Ella tiene treinta años ahora' },
+    { prompt: 'Active Recall · Pide que te envíen un mensaje más tarde:', target: 'Please send me a message later', translation: 'Por favor envíame un mensaje más tarde' }
+  ],
+  cloze: [
+    { dialogue: 'Sofia: How old are you, Liam?<br>Liam: _____ twenty-eight years old.', options: ['I am', 'I have', 'I has'], answer: 0 },
+    { dialogue: 'Liam: _____ is your phone number?<br>Sofia: It is 809-554-321.', options: ['Where', 'Who', 'What'], answer: 2 },
+    { dialogue: 'Liam: How old is your sister Elena?<br>Sofia: _____ nineteen years old.', options: ['She is', 'She have', 'He are'], answer: 0 },
+    { dialogue: 'Sofia: Is Carlos thirty years old?<br>Liam: No, he is _____ years old.', options: ['three', 'thirteen', 'thirty-one'], answer: 1 },
+    { dialogue: 'Liam: How old _____ your parents?<br>Sofia: They are sixty-two years old.', options: ['is', 'am', 'are'], answer: 2 },
+    { dialogue: 'Sofia: My number has a zero: 809. How do you say 0?<br>Liam: You say _____.', options: ['oh', 'ten', 'none'], answer: 0 },
+    { dialogue: 'Liam: _____ old is your cousin?<br>Sofia: He is fifteen.', options: ['What', 'Who', 'How'], answer: 2 },
+    { dialogue: 'Sofia: Are you fifty years old?<br>Liam: No, I _____ forty-six.', options: ['am', 'is', 'are'], answer: 0 }
+  ],
+  dictations: [
+    { en: 'Good afternoon! My name is Sofia and I am thirty years old.', es: '¡Buenas tardes! Mi nombre es Sofia y tengo treinta años.' },
+    { en: 'What is your phone number? My number is eight-oh-nine.', es: '¿Cuál es tu número de teléfono? Mi número es ocho-cero-nueve.' },
+    { en: 'My younger brother Carlos is thirteen years old today.', es: 'Mi hermano menor Carlos tiene trece años hoy.' },
+    { en: 'Please send me a message at double five, four-three-two-one.', es: 'Por favor envíame un mensaje al doble cinco, cuatro-tres-dos-uno.' },
+    { en: 'Liam is twenty-eight years old and he lives in Toronto.', es: 'Liam tiene veintiocho años y vive en Toronto.' },
+    { en: 'People often confuse thirteen and thirty when we speak fast.', es: 'La gente suele confundir trece y treinta cuando hablamos rápido.' },
+    { en: 'How old are your parents? They are sixty-five years old.', es: '¿Cuántos años tienen tus padres? Tienen sesenta y cinco años.' }
+  ],
+  listening: [
+    { audio: 'I am twenty-eight years old. What about you? And how old is your younger brother, Carlos?', question: 'How old is Liam?', options: ['Twenty-eight years old', 'Thirty years old', 'Eighteen years old'], answer: 0 },
+    { audio: 'I am thirty years old, and Carlos is thirteen. People often confuse thirteen and thirty when I say them fast!', question: 'How old is Carlos?', options: ['Thirteen', 'Thirty', 'Three'], answer: 0 },
+    { audio: 'Sure! My phone number is eight-oh-nine, double five, four-three-two-one. Please send me a message later!', question: 'Which digits are repeated ("double") in Sofia\'s phone number?', options: ['Five (55)', 'Nine (99)', 'One (11)'], answer: 0 },
+    { audio: 'Good afternoon, Sofia! Are you registering for the new English class at the community center today?', question: 'Where are they registering for the English class?', options: ['At the community center', 'At the library', 'At the train station'], answer: 0 },
+    { audio: 'My sister Elena is nineteen years old and my cousin is forty-two.', question: 'How old is Elena?', options: ['Nineteen years old', 'Ninety years old', 'Forty-two years old'], answer: 0 }
+  ],
+  video: {
+    title: 'Inmersión Real: Números, Edad y Teléfonos en Inglés (Pre-A1)',
+    videoId: 'b706K3hP2g8',
+    embedUrl: 'https://youtube.com',
+    url: 'https://youtube.com',
+    query: 'English conversation numbers age and phone numbers for beginners slow clear',
+    tip: 'Escucha cómo los hablantes nativos pronuncian los números dígito por dígito y observa la diferencia de acento entre -teen (13-19) y -ty (30-90).'
+  },
+  pronunciation: [
+    { en: 'How old are you?', es: '¿Cuántos años tienes?' },
+    { en: 'I am twenty-eight years old.', es: 'Tengo veintiocho años.' },
+    { en: 'What is your phone number?', es: '¿Cuál es tu número de teléfono?' },
+    { en: 'My number is eight-oh-nine, double five, four-three-two-one.', es: 'Mi número es ocho-cero-nueve, doble cinco, cuatro-tres-dos-uno.' },
+    { en: 'Carlos is thirteen and Sofia is thirty.', es: 'Carlos tiene trece y Sofia tiene treinta.' },
+    { en: 'Please send me a message later!', es: '¡Por favor envíame un mensaje más tarde!' }
+  ]
+};
