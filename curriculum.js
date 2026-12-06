@@ -81,7 +81,7 @@ window.UNIT_CONTENT_BANK['1'] = {
 // ============================================================================
 // FAMILY ENGLISH PRO - CURRICULUM.JS (UNIDAD 2: 50 EJERCICIOS COMPLETOS)
 // ============================================================================
-window.UNIT_CONTENT_BANK['2'] = {
+window.UNIT_CONTENT_BANK['2'] = {x  
   reading: {
     title: 'Exchanging Phone Numbers & Ages (Números, Edad y Teléfonos)',
     lines: [
@@ -149,13 +149,42 @@ window.UNIT_CONTENT_BANK['2'] = {
     { audio: 'Good afternoon, Sofia! Are you registering for the new English class at the community center today?', question: 'Where are they registering for the English class?', options: ['At the community center', 'At the library', 'At the train station'], answer: 0 },
     { audio: 'My sister Elena is nineteen years old and my cousin is forty-two.', question: 'How old is Elena?', options: ['Nineteen years old', 'Ninety years old', 'Forty-two years old'], answer: 0 }
   ],
-  video: {
-    title: 'Inmersión Real: Números, Edad y Teléfonos en Inglés (Pre-A1)',
-    videoId: 'b706K3hP2g8',
+    video: {
+    title: 'A1 English Lesson 3 – Numbers, Age and Phone Numbers',
+    videoId: 'Fd32AEjTVpQ',
     embedUrl: 'https://youtube.com',
-    url: 'https://youtube.com',
-    query: 'English conversation numbers age and phone numbers for beginners slow clear',
-    tip: 'Escucha cómo los hablantes nativos pronuncian los números dígito por dígito y observa la diferencia de acento entre -teen (13-19) y -ty (30-90).'
+    url: 'https://www.youtube.com/watch?v=Fd32AEjTVpQ',
+    query: 'A1 English Lesson 3 Numbers Age and Phone Numbers',
+    tip: 'Escucha cómo el profesor marca el acento entre 13 (thirTEEN) y 30 (THIRty), recuerda usar "I am" para la edad y practica con un número inventado sin compartir datos reales.',
+    questions: [
+      {
+        question: '🎥 Pregunta 1 del Video: What is the main difference between 13 and 30 in English?',
+        options: [
+          'They are spelled the exact same way',
+          'The word stress (accent) is on a different syllable',
+          '30 is never used for ages'
+        ],
+        answer: 1
+      },
+      {
+        question: '🎥 Pregunta 2 del Video: Which verb must you use to say your age in English?',
+        options: [
+          'I have (I have 20 years)',
+          'I am (I am 20 years old)',
+          'I do (I do 20)'
+        ],
+        answer: 1
+      },
+      {
+        question: '🎥 Pregunta 3 del Video: What safety advice does the lesson give at the end?',
+        options: [
+          'Always use a made-up phone number and never share private details online',
+          'Write your real phone number in the comments',
+          'Skip the zero when reading phone numbers'
+        ],
+        answer: 0
+      }
+    ]
   },
   pronunciation: [
     { en: 'How old are you?', es: '¿Cuántos años tienes?' },
