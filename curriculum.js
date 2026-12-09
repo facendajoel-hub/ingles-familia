@@ -266,39 +266,27 @@ window.UNIT_CONTENT_BANK['3'] = {
     { audio: 'My parents live in Toronto, so I call them every weekend.', question: 'When does Liam call his parents?', options: ['Every weekend', 'Every Tuesday', 'Every night'], answer: 0 },
     { audio: 'Their favorite game is soccer in the park.', question: 'Where do they like to play soccer?', options: ['In the park', 'In the building', 'At the community center'], answer: 0 }
   ],
-  video: {
-    title: 'Lesson 04 | Possessive Adjectives (my, your, his, her) & Family (A1)',
-    videoId: '3G1kDnjCMbg',
+    video: {
+    title: 'Inmersión Rápida: Pronombres Posesivos en Contexto (4 Minutos)',
+    videoId: 'ywXLSQXGu-k',
     embedUrl: 'https://youtube.com',
-    url: 'https://www.youtube.com/watch?v=3G1kDnjCMbg',
-    query: 'Lesson 04 Possessive adjectives my your his her family A1',
-    tip: 'Presta atención a cómo Emma y Jake usan "my", "your", "his" y "her" para presentar a su familia (mother, father, sister, friend).',
+    url: 'https://youtube.com',
+    query: 'Possessive pronouns mine yours his hers ours theirs conversation',
+    tip: 'Mira estos 4 minutos de diálogo entre Emma y Jack y fíjate cómo reemplazan el objeto usando "mine", "yours", "hers" y "ours".',
     questions: [
       {
-        question: '🎥 Pregunta 1 del Video: Which possessive adjective do we use when talking about a woman or girl?',
-        options: [
-          'His',
-          'Her',
-          'Our'
-        ],
+        question: '🎥 Pregunta 1 del Video: How do you say "Ese teléfono es mío" without repeating "phone"?',
+        options: ['That is my', 'That is mine', 'That is me'],
         answer: 1
       },
       {
-        question: '🎥 Pregunta 2 del Video: Which possessive adjective do we use when talking about a man or boy?',
-        options: [
-          'His',
-          'Her',
-          'My'
-        ],
-        answer: 0
+        question: '🎥 Pregunta 2 del Video: Which word replaces "her bag" at the end of a sentence?',
+        options: ['Her', 'Hers', 'She'],
+        answer: 1
       },
       {
-        question: '🎥 Pregunta 3 del Video: Which family members are practiced in this lesson?',
-        options: [
-          'Mother, father, and sister',
-          'Grandfather, uncle, and nephew',
-          'Neighbors and coworkers'
-        ],
+        question: '🎥 Pregunta 3 del Video: Which possessive word stays the same before a noun and alone?',
+        options: ['His', 'Our', 'Your'],
         answer: 0
       }
     ]
