@@ -195,3 +195,120 @@ window.UNIT_CONTENT_BANK['2'] = {
     { en: 'Please send me a message later!', es: '¡Por favor envíame un mensaje más tarde!' }
   ]
 };
+// ============================================================================
+// FAMILY ENGLISH PRO - CURRICULUM.JS (UNIDAD 3: 50 EJERCICIOS COMPLETOS)
+// ============================================================================
+window.UNIT_CONTENT_BANK['3'] = {
+  reading: {
+    title: 'Talking About Family & Possessives (La Familia y Posesivos)',
+    lines: [
+      { speaker: 'Sofia', en: 'Look at this photo on my phone, Liam! This is my family at our Sunday dinner.', es: '¡Mira esta foto en mi teléfono, Liam! Esta es mi familia en nuestra cena del domingo.' },
+      { speaker: 'Liam', en: 'What a nice picture, Sofia! Who is the tall man standing next to your mother?', es: '¡Qué linda foto, Sofia! ¿Quién es el hombre alto que está al lado de tu madre?' },
+      { speaker: 'Sofia', en: 'That is my father, David. He is a teacher, and his hobby is cooking for everyone. Next to him is my sister, Elena, with her husband.', es: 'Ese es mi padre, David. Él es profesor, y su pasatiempo es cocinar para todos. Al lado de él está mi hermana, Elena, con su esposo.' },
+      { speaker: 'Liam', en: 'And who are the two children sitting in front of your parents?', es: '¿Y quiénes son los dos niños sentados delante de tus padres?' },
+      { speaker: 'Sofia', en: 'The boy is my younger brother, Carlos, and the little girl is my niece, Maya. Their favorite game is soccer in the park.', es: 'El niño es mi hermano menor, Carlos, y la niña pequeña es mi sobrina, Maya. Su juego favorito es el fútbol en el parque.' },
+      { speaker: 'Liam', en: 'You have a wonderful family! My parents live in Toronto, so I call them every weekend.', es: '¡Tienes una familia maravillosa! Mis padres viven en Toronto, así que los llamo cada fin de semana.' }
+    ],
+    questions: [
+      { question: 'Where is Sofia\'s family in the photo?', options: ['At their Sunday dinner', 'At the airport', 'At a school'], answer: 0 },
+      { question: 'What is Sofia\'s father\'s name and job?', options: ['His name is Carlos and he is a doctor', 'His name is David and he is a teacher', 'His name is Liam and he is a chef'], answer: 1 },
+      { question: 'What is David\'s hobby?', options: ['Playing soccer', 'Cooking for everyone', 'Reading books'], answer: 1 },
+      { question: 'Who is standing next to David in the photo?', options: ['Sofia\'s sister Elena and her husband', 'Liam\'s parents', 'Carlos\'s friends'], answer: 0 },
+      { question: 'Who is Maya?', options: ['Sofia\'s mother', 'Sofia\'s niece', 'Liam\'s sister'], answer: 1 },
+      { question: 'What is Carlos and Maya\'s favorite game?', options: ['Basketball', 'Tennis', 'Soccer in the park'], answer: 2 },
+      { question: 'Where do Liam\'s parents live?', options: ['In Toronto', 'In Madrid', 'In London'], answer: 0 },
+      { question: 'How often does Liam call his parents?', options: ['Every weekend', 'Once a year', 'Every morning'], answer: 0 }
+    ]
+  },
+  chunks: [
+    { chunk: 'Look at this photo on my phone!', meaning: '¡Mira esta foto en mi teléfono!', example: 'Look at this photo on my phone, Liam! This is my family.', options: ['¡Mira esta foto en mi teléfono!', '¡Apaga tu teléfono por favor!', '¿Dónde está mi teléfono?'], answer: 0 },
+    { chunk: 'What a nice picture!', meaning: '¡Qué linda foto! / ¡Qué buena imagen!', example: 'What a nice picture, Sofia! Who is the tall man?', options: ['¡Qué foto tan borrosa!', '¡Qué linda foto! / ¡Qué buena imagen!', '¡No me gusta esa foto!'], answer: 1 },
+    { chunk: 'Standing next to...', meaning: 'De pie al lado de... / Junto a...', example: 'Who is the tall man standing next to your mother?', options: ['Lejos de...', 'De pie al lado de... / Junto a...', 'Detrás de...'], answer: 1 },
+    { chunk: 'His hobby / Her husband', meaning: 'Su pasatiempo (de él) / Su esposo (de ella)', example: 'David loves cooking; his hobby is great. Elena is here with her husband.', options: ['His = de ella, Her = de él', 'His = de él, Her = de ella', 'Ambos significan "nuestro"'], answer: 1 },
+    { chunk: 'Their favorite game', meaning: 'Su juego favorito (de ellos / de ellas)', example: 'Carlos and Maya love sports; their favorite game is soccer.', options: ['Mi juego favorito', 'Tu juego favorito', 'Su juego favorito (de ellos)'], answer: 2 },
+    { chunk: 'Error Correction: "¿Cómo decir \'su nombre\' cuando hablas de una mujer?"', meaning: 'En inglés el posesivo depende de quién posee: "her" para mujer y "his" para hombre.', example: 'Correcto: This is my sister. Her name is Elena.', options: ['This is my sister. His name is Elena.', 'This is my sister. Her name is Elena.', 'This is my sister. Your name is Elena.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo decir \'mis padres\' en inglés?"', meaning: 'Los adjetivos posesivos en inglés NO tienen plural (nunca se dice "mys").', example: 'Correcto: My parents live in Toronto.', options: ['Mys parents live in Toronto.', 'My parents live in Toronto.', 'Me parents live in Toronto.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Qué significa \'parents\' en inglés?"', meaning: '"Parents" significa "padres" (mamá y papá). "Parientes" se dice "relatives".', example: 'Correcto: My mother and father are my parents.', options: ['Parents significa primos y tíos.', 'Parents significa mamá y papá.', 'Parents significa hermanos.'], answer: 1 },
+    { chunk: 'Every weekend', meaning: 'Cada fin de semana / Todos los fines de semana', example: 'My parents live in Toronto, so I call them every weekend.', options: ['Cada fin de semana', 'El mes pasado', 'Todos los lunes'], answer: 0 }
+  ],
+  builders: [
+    { prompt: 'Active Recall · Presenta a tu familia en una foto:', target: 'This is my family at Sunday dinner', translation: 'Esta es mi familia en la cena del domingo' },
+    { prompt: 'Active Recall · Di cuál es el pasatiempo de tu padre (usando his):', target: 'His hobby is cooking for everyone', translation: 'Su pasatiempo es cocinar para todos' },
+    { prompt: 'Active Recall · Presenta a tu hermana y a su esposo (usando her):', target: 'My sister is with her husband', translation: 'Mi hermana está con su esposo' },
+    { prompt: 'Active Recall · Di dónde viven tus padres:', target: 'My parents live in Toronto now', translation: 'Mis padres viven en Toronto ahora' },
+    { prompt: 'Active Recall · Habla del juego favorito de dos niños (usando their):', target: 'Their favorite game is soccer today', translation: 'Su juego favorito es el fútbol hoy' },
+    { prompt: 'Active Recall · Pregunta quién es la mujer al lado de tu madre:', target: 'Who is standing next to your mother', translation: '¿Quién está al lado de tu madre?' },
+    { prompt: 'Active Recall · Di que llamas a tu familia cada fin de semana:', target: 'I call my family every weekend', translation: 'Llamo a mi familia cada fin de semana' }
+  ],
+  cloze: [
+    { dialogue: 'Liam: Who is that man?<br>Sofia: That is my father. _____ name is David.', options: ['Her', 'His', 'Its'], answer: 1 },
+    { dialogue: 'Sofia: This is my sister Elena with _____ husband.', options: ['his', 'her', 'their'], answer: 1 },
+    { dialogue: 'Liam: Where do _____ parents live?<br>Sofia: They live near the park.', options: ['you', 'your', 'yours'], answer: 1 },
+    { dialogue: 'Sofia: Carlos and Maya love sports. _____ favorite game is soccer.', options: ['His', 'Her', 'Their'], answer: 2 },
+    { dialogue: 'Liam: Look at this photo! This is _____ family in Canada.', options: ['my', 'me', 'I'], answer: 0 },
+    { dialogue: 'Sofia: We love Sunday dinners. _____ family is very close.', options: ['We', 'Our', 'Us'], answer: 1 },
+    { dialogue: 'Liam: Is David your uncle?<br>Sofia: No, he is my _____.', options: ['sister', 'mother', 'father'], answer: 2 },
+    { dialogue: 'Sofia: Maya is my brother\'s daughter, so she is my _____.', options: ['niece', 'nephew', 'cousin'], answer: 0 }
+  ],
+  dictations: [
+    { en: 'Look at this photo! This is my family at our Sunday dinner.', es: '¡Mira esta foto! Esta es mi familia en nuestra cena del domingo.' },
+    { en: 'My father is a teacher and his hobby is cooking.', es: 'Mi padre es profesor y su pasatiempo es cocinar.' },
+    { en: 'Next to him is my sister Elena with her husband.', es: 'Al lado de él está mi hermana Elena con su esposo.' },
+    { en: 'My younger brother Carlos and my niece Maya love soccer.', es: 'A mi hermano menor Carlos y a mi sobrina Maya les encanta el fútbol.' },
+    { en: 'Their favorite game is soccer in the park on Sundays.', es: 'Su juego favorito es el fútbol en el parque los domingos.' },
+    { en: 'My parents live in Toronto, so I call them every weekend.', es: 'Mis padres viven en Toronto, así que los llamo cada fin de semana.' },
+    { en: 'Who is the tall man standing next to your mother?', es: '¿Quién es el hombre alto que está de pie al lado de tu madre?' }
+  ],
+  listening: [
+    { audio: 'That is my father, David. He is a teacher, and his hobby is cooking for everyone.', question: 'What is David\'s profession?', options: ['He is a teacher', 'He is a doctor', 'He is a driver'], answer: 0 },
+    { audio: 'Next to him is my sister, Elena, with her husband.', question: 'Who is Elena with in the photo?', options: ['With her husband', 'With her teacher', 'With her neighbor'], answer: 0 },
+    { audio: 'The boy is my younger brother, Carlos, and the little girl is my niece, Maya.', question: 'Who is Carlos?', options: ['Sofia\'s younger brother', 'Sofia\'s father', 'Liam\'s cousin'], answer: 0 },
+    { audio: 'My parents live in Toronto, so I call them every weekend.', question: 'When does Liam call his parents?', options: ['Every weekend', 'Every Tuesday', 'Every night'], answer: 0 },
+    { audio: 'Their favorite game is soccer in the park.', question: 'Where do they like to play soccer?', options: ['In the park', 'In the building', 'At the community center'], answer: 0 }
+  ],
+  video: {
+    title: 'Lesson 04 | Possessive Adjectives (my, your, his, her) & Family (A1)',
+    videoId: '3G1kDnjCMbg',
+    embedUrl: 'https://youtube.com',
+    url: 'https://www.youtube.com/watch?v=3G1kDnjCMbg',
+    query: 'Lesson 04 Possessive adjectives my your his her family A1',
+    tip: 'Presta atención a cómo Emma y Jake usan "my", "your", "his" y "her" para presentar a su familia (mother, father, sister, friend).',
+    questions: [
+      {
+        question: '🎥 Pregunta 1 del Video: Which possessive adjective do we use when talking about a woman or girl?',
+        options: [
+          'His',
+          'Her',
+          'Our'
+        ],
+        answer: 1
+      },
+      {
+        question: '🎥 Pregunta 2 del Video: Which possessive adjective do we use when talking about a man or boy?',
+        options: [
+          'His',
+          'Her',
+          'My'
+        ],
+        answer: 0
+      },
+      {
+        question: '🎥 Pregunta 3 del Video: Which family members are practiced in this lesson?',
+        options: [
+          'Mother, father, and sister',
+          'Grandfather, uncle, and nephew',
+          'Neighbors and coworkers'
+        ],
+        answer: 0
+      }
+    ]
+  },
+  pronunciation: [
+    { en: 'This is my family at our Sunday dinner.', es: 'Esta es mi familia en nuestra cena del domingo.' },
+    { en: 'His hobby is cooking for everyone.', es: 'Su pasatiempo es cocinar para todos.' },
+    { en: 'My sister Elena is with her husband.', es: 'Mi hermana Elena está con su esposo.' },
+    { en: 'Their favorite game is soccer in the park.', es: 'Su juego favorito es el fútbol en el parque.' },
+    { en: 'My parents live in Toronto, so I call them every weekend.', es: 'Mis padres viven en Toronto, así que los llamo cada fin de semana.' },
+    { en: 'You have a wonderful family!', es: '¡Tienes una familia maravillosa!' }
+  ]
+};
