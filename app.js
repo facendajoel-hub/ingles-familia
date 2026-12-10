@@ -400,14 +400,32 @@ if ('speechSynthesis' in window) {
     window.speechSynthesis.getVoices();
 }
 
-function getNaturalEnglishVoices() {
-  const all = window.speechSynthesis.getVoices()
-    .filter(v => v.lang.startsWith('en'));
-  const nat = all.filter(v =>
-    /Natural|Online|Neural|Google|Aria|Jenny|Guy/i
-      .test(v.name)
+function getBestEnglishVoice(preferredGender = 'female') {
+  const voices = window.speechSynthesis.getVoices();
+  const enVoices = voices.filter(v => v.lang.startsWith('en'));
+
+  // 1. Prioridad máxima: Voces neuronales de Edge/Windows 11 ("Natural") o Google Chrome ("Google")
+  const naturalVoices = enVoices.filter(v =>
+    v.name.includes('Natural') ||
+    v.name.includes('Online') ||
+    v.name.includes('Google') ||
+    v.name.includes('Premium') ||
+    v.name.includes('Enhanced')
   );
-  return nat.length ? nat : all;
+
+  const pool = naturalVoices.length > 0 ? naturalVoices : enVoices;
+
+  if (preferredGender === 'male') {
+    return (
+      pool.find(v => /Guy|Andrew|Brian|Christopher|Roger|Daniel|Male|David/i.test(v.name)) ||
+      pool[0]
+    );
+  }
+
+  return (
+    pool.find(v => /Aria|Jenny|Ava|Emma|Sonia|Libby|Samantha|Victoria|Zira|Female|Google US English/i.test(v.name)) ||
+    pool[0]
+  );
 }
 
 function speakText(text, rate = 0.92) {
