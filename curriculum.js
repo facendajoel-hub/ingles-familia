@@ -300,3 +300,108 @@ window.UNIT_CONTENT_BANK['3'] = {
     { en: 'You have a wonderful family!', es: '¡Tienes una familia maravillosa!' }
   ]
 };
+// ============================================================================
+// FAMILY ENGLISH PRO - CURRICULUM.JS (UNIDAD 4: DÍAS, MESES Y LA HORA)
+// ============================================================================
+window.UNIT_CONTENT_BANK['4'] = {
+  reading: {
+    title: 'Days, Months & Telling the Time (Días, Meses y la Hora)',
+    lines: [
+      { speaker: 'Liam', en: 'Good morning, Sofia! What time is our next English study session?', es: '¡Buenos días, Sofia! ¿A qué hora es nuestra próxima sesión de estudio de inglés?' },
+      { speaker: 'Sofia', en: 'Hi Liam! Our session is on Wednesday at half past six in the evening. Do not forget that days and months always start with a capital letter in English!', es: '¡Hola Liam! Nuestra sesión es el miércoles a las seis y media de la tarde. ¡No olvides que los días y los meses siempre empiezan con letra mayúscula en inglés!' },
+      { speaker: 'Liam', en: 'Good reminder! Let me check my calendar. Today is Monday, October twelfth, right?', es: '¡Buen recordatorio! Déjame revisar mi calendario. Hoy es lunes 12 de octubre, ¿verdad?' },
+      { speaker: 'Sofia', en: 'Yes! And next month, in November, we have a special speaking workshop on Saturday morning at nine o\'clock.', es: '¡Sí! Y el próximo mes, en noviembre, tenemos un taller especial de conversación el sábado por la mañana a las nueve en punto.' },
+      { speaker: 'Liam', en: 'That sounds great! What time does it finish? I have lunch with my brother Carlos at quarter past one.', es: '¡Suena genial! ¿A qué hora termina? Almuerzo con mi hermano Carlos a la una y cuarto.' },
+      { speaker: 'Sofia', en: 'It finishes at noon, so you will have plenty of time to meet him!', es: 'Termina al mediodía, ¡así que tendrás tiempo de sobra para encontrarte con él!' }
+    ],
+    questions: [
+      { question: 'What day of the week is their next English study session?', options: ['On Wednesday', 'On Monday', 'On Saturday'], answer: 0 },
+      { question: 'What time is the study session on Wednesday?', options: ['At half past six (6:30 PM)', 'At nine o\'clock (9:00 AM)', 'At noon (12:00 PM)'], answer: 0 },
+      { question: 'What capitalization rule does Sofia remind Liam about?', options: ['Days and months always start with a capital letter', 'Numbers are always capitalized', 'Time expressions are always in uppercase'], answer: 0 },
+      { question: 'What is today\'s date in the conversation?', options: ['Monday, October twelfth', 'Wednesday, November twelfth', 'Saturday, October tenth'], answer: 0 },
+      { question: 'When is the special speaking workshop?', options: ['In November, on Saturday morning at 9:00', 'In October, on Monday night', 'In December, on Sunday afternoon'], answer: 0 },
+      { question: 'What time does Liam have lunch with his brother Carlos?', options: ['At quarter past one (1:15)', 'At quarter to one (12:45)', 'At half past two (2:30)'], answer: 0 },
+      { question: 'What time does the Saturday workshop finish?', options: ['At noon (12:00 PM)', 'At midnight (12:00 AM)', 'At three o\'clock'], answer: 0 },
+      { question: 'Who is Liam having lunch with on Saturday?', options: ['His brother Carlos', 'His sister Elena', 'His neighbor Sofia'], answer: 0 }
+    ]
+  },
+  chunks: [
+    { chunk: 'What time is it? / What time is...?', meaning: '¿Qué hora es? / ¿A qué hora es...?', example: 'Excuse me, what time is our next English study session?', options: ['¿Qué día es hoy?', '¿Qué hora es? / ¿A qué hora es...?', '¿En qué mes estamos?'], answer: 1 },
+    { chunk: 'On Wednesday / In November / At 6:30', meaning: 'Preposiciones de tiempo: ON + días, IN + meses/años, AT + horas exactas.', example: 'The class is on Wednesday at 6:30, and the workshop is in November.', options: ['ON para horas, AT para meses, IN para días.', 'ON para días, IN para meses, AT para horas.', 'Siempre se usa IN para todo.'], answer: 1 },
+    { chunk: 'Half past six / Quarter past one', meaning: 'Las seis y media (6:30) / La una y cuarto (1:15)', example: 'Our session is at half past six, and lunch is at quarter past one.', options: ['Las seis y cuarto / La una y media', 'Las seis y media / La una y cuarto', 'Las cinco y media / Las dos menos cuarto'], answer: 1 },
+    { chunk: 'At noon / At midnight', meaning: 'Al mediodía (12:00 PM) / A la medianoche (12:00 AM)', example: 'The morning workshop finishes right at noon.', options: ['Al mediodía / A la medianoche', 'Por la tarde / Por la madrugada', 'Ayer / Mañana'], answer: 0 },
+    { chunk: 'Plenty of time', meaning: 'Tiempo de sobra / Mucho tiempo disponible', example: 'It finishes at noon, so you will have plenty of time!', options: ['Muy poco tiempo', 'Tiempo de sobra / Mucho tiempo', 'Llegar tarde'], answer: 1 },
+    { chunk: 'Error Correction: "Días y meses siempre llevan MAYÚSCULA inicial"', meaning: 'A diferencia del español, en inglés Monday, Wednesday, October y November siempre van con mayúscula.', example: 'Correcto: Today is Monday, October twelfth.', options: ['Today is monday, october twelfth.', 'Today is Monday, October twelfth.', 'Today is MONDAY, october twelfth.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo decir \'el lunes\' en inglés?"', meaning: 'Nunca uses "the" antes de un día de la semana; usa la preposición "on".', example: 'Correcto: We study English on Wednesday.', options: ['We study English the Wednesday.', 'We study English on Wednesday.', 'We study English in Wednesday.'], answer: 1 },
+    { chunk: 'Error Correction: "¿Cómo decir una hora exacta en punto?"', meaning: 'Usa "o\'clock" únicamente con horas exactas (nine o\'clock), nunca con minutos.', example: 'Correcto: The class starts at nine o\'clock.', options: ['The class starts at nine thirty o\'clock.', 'The class starts at nine o\'clock.', 'The class starts in nine o\'clock.'], answer: 1 },
+    { chunk: 'Good reminder!', meaning: '¡Buen recordatorio!', example: 'Use capital letters for months. — Good reminder, thank you!', options: ['¡Buen recordatorio!', '¡Mala idea!', '¡Qué tarde es!'], answer: 0 }
+  ],
+  builders: [
+    { prompt: 'Active Recall · Pregunta a qué hora empieza la sesión:', target: 'What time is our study session', translation: '¿A qué hora es nuestra sesión de estudio?' },
+    { prompt: 'Active Recall · Di que la clase es el miércoles a las seis y media:', target: 'Our class is on Wednesday at six thirty', translation: 'Nuestra clase es el miércoles a las seis y treinta' },
+    { prompt: 'Active Recall · Di que hoy es lunes doce de octubre:', target: 'Today is Monday October twelfth', translation: 'Hoy es lunes doce de octubre' },
+    { prompt: 'Active Recall · Di que el taller es en noviembre por la mañana:', target: 'The workshop is in November on Saturday morning', translation: 'El taller es en noviembre el sábado por la mañana' },
+    { prompt: 'Active Recall · Di que almuerzas a la una y cuarto:', target: 'I have lunch at quarter past one', translation: 'Almuerzo a la una y cuarto' },
+    { prompt: 'Active Recall · Di que la reunión termina al mediodía:', target: 'The morning meeting finishes at noon', translation: 'La reunión de la mañana termina al mediodía' },
+    { prompt: 'Active Recall · Di que tienes tiempo de sobra hoy:', target: 'You have plenty of time today', translation: 'Tienes tiempo de sobra hoy' }
+  ],
+  cloze: [
+    { dialogue: 'Liam: What day is our class?<br>Sofia: It is _____ Wednesday.', options: ['in', 'on', 'at'], answer: 1 },
+    { dialogue: 'Sofia: What time does it start?<br>Liam: It starts _____ seven o\'clock.', options: ['at', 'on', 'in'], answer: 0 },
+    { dialogue: 'Liam: When is your birthday?<br>Sofia: My birthday is _____ November.', options: ['at', 'on', 'in'], answer: 2 },
+    { dialogue: 'Sofia: It is 6:30 PM. It is half _____ six in the evening.', options: ['to', 'past', 'quarter'], answer: 1 },
+    { dialogue: 'Liam: It is 1:15 PM. It is _____ past one.', options: ['half', 'quarter', 'noon'], answer: 1 },
+    { dialogue: 'Sofia: Remember to write _____ with a capital letter!', options: ['october', 'October', 'oCTOBER'], answer: 1 },
+    { dialogue: 'Liam: 12:00 PM is _____, and 12:00 AM is midnight.', options: ['noon', 'morning', 'evening'], answer: 0 },
+    { dialogue: 'Sofia: Which day comes after Thursday?<br>Liam: _____ comes after Thursday.', options: ['Tuesday', 'Friday', 'Monday'], answer: 1 }
+  ],
+  dictations: [
+    { en: 'What time is it? It is half past six in the evening.', es: '¿Qué hora es? Son las seis y media de la tarde.' },
+    { en: 'Our English study session is on Wednesday at seven o\'clock.', es: 'Nuestra sesión de estudio de inglés es el miércoles a las siete en punto.' },
+    { en: 'Days of the week and months always start with a capital letter.', es: 'Los días de la semana y los meses siempre empiezan con letra mayúscula.' },
+    { en: 'Today is Monday, October twelfth, and next month is November.', es: 'Hoy es lunes doce de octubre y el próximo mes es noviembre.' },
+    { en: 'I have lunch with my brother Carlos at quarter past one.', es: 'Almuerzo con mi hermano Carlos a la una y cuarto.' },
+    { en: 'The Saturday morning workshop starts at nine and finishes at noon.', es: 'El taller del sábado por la mañana empieza a las nueve y termina al mediodía.' },
+    { en: 'You will have plenty of time to arrive before one o\'clock.', es: 'Tendrás tiempo de sobra para llegar antes de la una en punto.' }
+  ],
+  listening: [
+    { audio: 'Our session is on Wednesday at half past six in the evening.', question: 'When is the English study session?', options: ['On Wednesday at 6:30 PM', 'On Monday at 6:00 AM', 'On Friday at 7:30 PM'], answer: 0 },
+    { audio: 'Do not forget that days and months always start with a capital letter in English!', question: 'What grammar rule does Sofia mention?', options: ['Capital letters for days and months', 'Using "the" before days', 'Writing numbers in words'], answer: 0 },
+    { audio: 'And next month, in November, we have a special speaking workshop on Saturday morning at nine o\'clock.', question: 'What time does the November workshop start?', options: ['At nine o\'clock in the morning', 'At half past six', 'At noon'], answer: 0 },
+    { audio: 'I have lunch with my brother Carlos at quarter past one.', question: 'What time is Liam\'s lunch?', options: ['1:15 (quarter past one)', '12:45 (quarter to one)', '1:30 (half past one)'], answer: 0 },
+    { audio: 'It finishes at noon, so you will have plenty of time to meet him!', question: 'When does the workshop end?', options: ['At 12:00 PM (noon)', 'At 2:00 PM', 'At midnight'], answer: 0 }
+  ],
+  video: {
+    title: 'Inmersión Real: Días, Meses y Decir la Hora en Inglés (4 Minutos)',
+    videoId: 'x8tF2aQnwvM',
+    embedUrl: 'https://youtube.com',
+    url: 'https://youtube.com',
+    query: 'Days of the week months of the year telling time English conversation A1',
+    tip: 'Presta atención a cómo se usan las preposiciones "on" (para días), "in" (para meses) y "at" (para las horas) en conversaciones reales.',
+    questions: [
+      {
+        question: '🎥 Pregunta 1 del Video: Which preposition do we use before days of the week (e.g., Monday, Saturday)?',
+        options: ['on', 'in', 'at'],
+        answer: 0
+      },
+      {
+        question: '🎥 Pregunta 2 del Video: Which preposition do we use before a specific time (e.g., 7:00, half past six)?',
+        options: ['in', 'on', 'at'],
+        answer: 2
+      },
+      {
+        question: '🎥 Pregunta 3 del Video: How do you say 6:30 in natural English?',
+        options: ['Half past six', 'Quarter to six', 'Six o\'clock'],
+        answer: 0
+      }
+    ]
+  },
+  pronunciation: [
+    { en: 'What time is our English session?', es: '¿A qué hora es nuestra sesión de inglés?' },
+    { en: 'It is on Wednesday at half past six.', es: 'Es el miércoles a las seis y media.' },
+    { en: 'Today is Monday, October twelfth.', es: 'Hoy es lunes doce de octubre.' },
+    { en: 'The workshop is in November on Saturday morning.', es: 'El taller es en noviembre el sábado por la mañana.' },
+    { en: 'I have lunch at quarter past one.', es: 'Almuerzo a la una y cuarto.' },
+    { en: 'It finishes at noon, so we have plenty of time!', es: 'Termina al mediodía, ¡así que tenemos tiempo de sobra!' }
+  ]
+};
